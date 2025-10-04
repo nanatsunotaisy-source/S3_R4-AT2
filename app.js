@@ -10,5 +10,5 @@ const PORT = 8081;
 // Inicia o servidor, que fica "escutando" na porta definida
 // sempre a última do côdigo
 app.listen(PORT,()=>{
-    console.log(`servidor usuario rodando na porta ${PORT}`)
+    console.log(`servidor de Usuarios rodando na porta ${PORT}`)
 });
